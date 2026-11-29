@@ -6,7 +6,7 @@ const I18N = {
         register: "Register",
         welcomeBack: "Welcome Back",
         createAccount: "Create Household Account",
-        username: "Username",
+        username: "Username / Email",
         password: "Password",
         householdName: "Household Name",
         familyMembers: "Family Members",
@@ -32,10 +32,13 @@ const I18N = {
         printReport: "Print Report",
         energyKwh: "Energy (kWh)",
         co2Kg: "CO₂ (kg)",
-        tip_ac: "Set AC temperature to 24°C instead of 18°C to cut cooling energy by up to 24%.",
-        tip_led: "Use 9W–15W LED bulbs instead of high-wattage lamps to lower lighting power draw.",
-        tip_solar: "Per-person emissions are elevated. Consider rooftop solar or 5-star appliances.",
-        tip_standby: "Switch off TVs, chargers, and appliances at the wall to avoid standby power loss."
+        TIP_AC: "Set AC temperature to 24°C instead of 18°C to cut cooling energy by up to 24%.",
+        TIP_FRIDGE: "Keep refrigerator coils clean and avoid frequent door openings to save energy.",
+        TIP_FAN: "Switch to BLDC energy-efficient ceiling fans to cut fan power draw by 50%.",
+        TIP_LED: "Use 9W–15W LED bulbs instead of high-wattage lamps to lower lighting power draw.",
+        TIP_WASHING: "Run full loads in cold-water mode on your washing machine to reduce electricity use.",
+        TIP_SOLAR: "Per-person emissions are elevated. Consider rooftop solar or 5-star appliances.",
+        TIP_STANDBY: "Switch off TVs, chargers, and appliances at the wall to avoid standby power loss."
     },
     hi: {
         appTitle: "इको-ट्रैक घरेलू उत्सर्जन",
@@ -44,7 +47,7 @@ const I18N = {
         register: "पंजीकरण",
         welcomeBack: "वापसी पर स्वागत है",
         createAccount: "घरेलू खाता बनाएं",
-        username: "उपयोगकर्ता नाम",
+        username: "उपयोगकर्ता नाम / ईमेल",
         password: "पासवर्ड",
         householdName: "घर का नाम",
         familyMembers: "परिवार के सदस्य",
@@ -70,10 +73,13 @@ const I18N = {
         printReport: "रिपोर्ट प्रिंट करें",
         energyKwh: "ऊर्जा (kWh)",
         co2Kg: "CO₂ (किग्रा)",
-        tip_ac: "बिजली बचाने के लिए एसी को 24°C पर रखें।",
-        tip_led: "कम बिजली खपत के लिए 9W–15W LED बल्ब अपनाएं।",
-        tip_solar: "प्रति व्यक्ति उत्सर्जन अधिक है; रूफटॉप सोलर या 5-स्टार उपकरणों पर विचार करें।",
-        tip_standby: "स्टैंडबाय बिजली खपत रोकने के लिए टीवी और चार्जर का स्विच बंद करें।"
+        TIP_AC: "बिजली बचाने के लिए एसी को 24°C पर रखें।",
+        TIP_FRIDGE: "बिजली बचाने के लिए फ्रिज का दरवाजा बार-बार न खोलें।",
+        TIP_FAN: "कम बिजली खपत के लिए BLDC सीलिंग फैन का उपयोग करें।",
+        TIP_LED: "कम बिजली खपत के लिए 9W–15W LED बल्ब अपनाएं।",
+        TIP_WASHING: "बिजली बचाने के लिए वॉशिंग मशीन को फुल लोड पर चलाएं।",
+        TIP_SOLAR: "प्रति व्यक्ति उत्सर्जन अधिक है; रूफटॉप सोलर या 5-स्टार उपकरणों पर विचार करें।",
+        TIP_STANDBY: "स्टैंडबाय बिजली खपत रोकने के लिए टीवी और चार्जर का स्विच बंद करें।"
     },
     kn: {
         appTitle: "ಇಕೋ-ಟ್ರ್ಯಾಕ್ ಗೃಹ ಬಳಕೆ",
@@ -82,7 +88,7 @@ const I18N = {
         register: "ನೋಂದಣಿ",
         welcomeBack: "ಮರಳಿ ಸ್ವಾಗತ",
         createAccount: "ಕುಟುಂಬ ಖಾತೆ ರಚಿಸಿ",
-        username: "ಬಳಕೆದಾರ ಹೆಸರು",
+        username: "ಬಳಕೆದಾರ ಹೆಸರು / ಇಮೇಲ್",
         password: "ಪಾಸ್‌ವರ್ಡ್",
         householdName: "ಮನೆಯ ಹೆಸರು",
         familyMembers: "ಕುಟುಂಬದ ಸದಸ್ಯರು",
@@ -108,10 +114,13 @@ const I18N = {
         printReport: "ವರದಿ ಮುದ್ರಿಸಿ",
         energyKwh: "ವಿದ್ಯುತ್ (kWh)",
         co2Kg: "CO₂ (ಕೆಜಿ)",
-        tip_ac: "ವಿದ್ಯುತ್ ಉಳಿಸಲು AC ತಾಪಮಾನವನ್ನು 24°C ನಲ್ಲಿ ಇರಿಸಿ.",
-        tip_led: "75% ವಿದ್ಯುತ್ ಉಳಿಸಲು ಸಾಮಾನ್ಯ ಬಲ್ಬ್ ಬದಲಿಗೆ LED ದೀಪಗಳನ್ನು ಬಳಸಿ.",
-        tip_solar: "ನಿಮ್ಮ CO₂ ಹೊರಸೂಸುವಿಕೆ ಹೆಚ್ಚಾಗಿದೆ. ಸೋಲಾರ್ ಅಥವಾ 5-ಸ್ಟಾರ್ ಉಪಕರಣ ಬಳಸಿ.",
-        tip_standby: "ವಿದ್ಯುತ್ ವ್ಯರ್ಥ ತಡೆಯಲು ಟಿವಿ ಮತ್ತು ಚಾರ್ಜರ್ ಸ್ವಿಚ್ ಆಫ್ ಮಾಡಿ."
+        TIP_AC: "ವಿದ್ಯುತ್ ಉಳಿಸಲು AC ತಾಪಮಾನವನ್ನು 24°C ನಲ್ಲಿ ಇರಿಸಿ.",
+        TIP_FRIDGE: "ವಿದ್ಯುತ್ ಉಳಿಸಲು ಫ್ರಿಡ್ಜ್ ಬಾಗಿಲನ್ನು ಪದೇ ಪದೇ ತೆರೆಯಬೇಡಿ.",
+        TIP_FAN: "ವಿದ್ಯುತ್ ಉಳಿಸಲು BLDC ಸೀಲಿಂಗ್ ಫ್ಯಾನ್ ಬಳಸಿ.",
+        TIP_LED: "75% ವಿದ್ಯುತ್ ಉಳಿಸಲು ಸಾಮಾನ್ಯ ಬಲ್ಬ್ ಬದಲಿಗೆ LED ದೀಪಗಳನ್ನು ಬಳಸಿ.",
+        TIP_WASHING: "ವಿದ್ಯುತ್ ಉಳಿಸಲು ವಾಷಿಂಗ್ ಮಷಿನ್ ಪೂರ್ಣ ಲೋಡ್‌ನಲ್ಲಿ ಬಳಸಿ.",
+        TIP_SOLAR: "ನಿಮ್ಮ CO₂ ಹೊರಸೂಸುವಿಕೆ ಹೆಚ್ಚಾಗಿದೆ. ಸೋಲಾರ್ ಅಥವಾ 5-ಸ್ಟಾರ್ ಉಪಕರಣ ಬಳಸಿ.",
+        TIP_STANDBY: "ವಿದ್ಯುತ್ ವ್ಯರ್ಥ ತಡೆಯಲು ಟಿವಿ ಮತ್ತು ಚಾರ್ಜರ್ ಸ್ವಿಚ್ ಆಫ್ ಮಾಡಿ."
     }
 };
 
@@ -155,11 +164,11 @@ document.getElementById("registerForm").addEventListener("submit", async e => {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-            username: document.getElementById("regUsername").value,
+            email: document.getElementById("regUsername").value.trim(),
             password: document.getElementById("regPassword").value,
-            householdName: document.getElementById("regHousehold").value,
+            name: document.getElementById("regHousehold").value.trim(),
             familyMembers: parseInt(document.getElementById("regMembers").value, 10),
-            city: document.getElementById("regCity").value
+            city: document.getElementById("regCity").value.trim()
         })
     });
     if (res.ok) {
@@ -167,7 +176,8 @@ document.getElementById("registerForm").addEventListener("submit", async e => {
         localStorage.setItem("ecoUser", JSON.stringify(currentUser));
         showDashboard();
     } else {
-        alert("Username already exists!");
+        const err = await res.json().catch(() => ({}));
+        alert(err.error || "Registration failed! Try a different username/email.");
     }
 });
 
@@ -177,7 +187,7 @@ document.getElementById("loginForm").addEventListener("submit", async e => {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-            username: document.getElementById("loginUsername").value,
+            email: document.getElementById("loginUsername").value.trim(),
             password: document.getElementById("loginPassword").value
         })
     });
@@ -199,16 +209,18 @@ document.getElementById("printBtn").addEventListener("click", () => window.print
 
 document.getElementById("applianceForm").addEventListener("submit", async e => {
     e.preventDefault();
+    const qty = parseInt(document.getElementById("quantityInput").value, 10) || 1;
+    const baseWatt = parseFloat(document.getElementById("wattageInput").value);
     await fetch("/api/appliances", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
             userId: currentUser.id,
             monthYear: document.getElementById("monthInput").value,
-            applianceName: document.getElementById("applianceSelect").value,
-            wattage: parseFloat(document.getElementById("wattageInput").value),
-            quantity: parseInt(document.getElementById("quantityInput").value, 10),
-            hoursPerDay: parseFloat(document.getElementById("hoursInput").value)
+            applianceName: `${document.getElementById("applianceSelect").value} (x${qty})`,
+            wattage: baseWatt * qty,
+            hoursPerDay: parseFloat(document.getElementById("hoursInput").value),
+            daysUsed: 30
         })
     });
     loadDashboard();
@@ -218,23 +230,24 @@ async function loadDashboard() {
     const res = await fetch(`/api/report/${currentUser.id}`);
     const data = await res.json();
 
-    document.getElementById("houseTitle").textContent = currentUser.householdName;
+    document.getElementById("houseTitle").textContent = currentUser.name;
     document.getElementById("memberCount").textContent = currentUser.familyMembers;
     document.getElementById("cityName").textContent = currentUser.city;
-    document.getElementById("perCapitaValue").textContent = `${data.perCapitaCo2} kg`;
+    document.getElementById("perCapitaValue").textContent = `${data.perCapitaCo2Kg} kg`;
 
     document.getElementById("reportBody").innerHTML = data.logs.map(log => `
         <tr>
             <td>${log.monthYear}</td>
             <td>${log.applianceName}</td>
-            <td>${log.quantity}</td>
+            <td>${log.daysUsed} days</td>
             <td>${log.hoursPerDay}</td>
             <td>${log.monthlyKwh}</td>
             <td><strong>${log.co2Kg}</strong></td>
         </tr>
     `).join("");
 
-    document.getElementById("ecoSuggestionsList").innerHTML = data.suggestions
+    const tips = data.suggestionKeys || [];
+    document.getElementById("ecoSuggestionsList").innerHTML = tips
         .map(key => `<li>${I18N[currentLang][key] || key}</li>`)
         .join("");
 
