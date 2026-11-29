@@ -30,8 +30,8 @@
 
             <form id="loginForm">
                 <h1 data-i18n="welcomeBack">Welcome Back</h1>
-                <label for="loginUsername" data-i18n="username">Username</label>
-                <input type="text" id="loginUsername" required>
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" required>
 
                 <label for="loginPassword" data-i18n="password">Password</label>
                 <input type="password" id="loginPassword" required>
@@ -41,20 +41,23 @@
 
             <form id="registerForm" class="hidden">
                 <h1 data-i18n="createAccount">Create Household Account</h1>
-                <label for="regUsername" data-i18n="username">Username</label>
-                <input type="text" id="regUsername" required>
+                <label for="regName">Name</label>
+                <input type="text" id="regName" required>
+
+                <label for="regEmail">Email</label>
+                <input type="email" id="regEmail" required>
 
                 <label for="regPassword" data-i18n="password">Password</label>
                 <input type="password" id="regPassword" required>
 
-                <label for="regHousehold" data-i18n="householdName">Household Name</label>
-                <input type="text" id="regHousehold" placeholder="e.g., Green Villa" required>
+                <label for="regHousehold" data-i18n="householdName">Household Type</label>
+                <input type="text" id="regHousehold" placeholder="e.g., Apartment" value="Apartment" required>
 
                 <label for="regMembers" data-i18n="familyMembers">Family Members</label>
                 <input type="number" id="regMembers" min="1" value="4" required>
 
                 <label for="regCity" data-i18n="city">City</label>
-                <input type="text" id="regCity" placeholder="e.g., Bengaluru" required>
+                <input type="text" id="regCity" placeholder="e.g., Bengaluru" value="Bengaluru" required>
 
                 <button type="submit" class="btn-primary" data-i18n="register">Register</button>
             </form>

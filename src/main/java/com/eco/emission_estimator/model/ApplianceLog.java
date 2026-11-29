@@ -15,8 +15,9 @@ public class ApplianceLog {
     private Long userId;
     private String applianceName;
     private double wattage;
+    private int quantity = 1;
     private double hoursPerDay;
-    private int daysUsed;
+    private int daysUsed = 30;
     private String monthYear;
 
     private double monthlyKwh;
@@ -27,7 +28,9 @@ public class ApplianceLog {
     @PrePersist
     @PreUpdate
     public void calculateEnergyAndEmissions() {
-        double rawKwh = (this.wattage * this.hoursPerDay * this.daysUsed) / 1000.0;
+        int effectiveDays = this.daysUsed > 0 ? this.daysUsed : 30;
+        int effectiveQty = this.quantity > 0 ? this.quantity : 1;
+        double rawKwh = (this.wattage * effectiveQty * this.hoursPerDay * effectiveDays) / 1000.0;
         this.monthlyKwh = Math.round(rawKwh * 100.0) / 100.0;
         this.co2Kg = Math.round((this.monthlyKwh * INDIA_GRID_EMISSION_FACTOR) * 100.0) / 100.0;
     }
@@ -43,6 +46,9 @@ public class ApplianceLog {
 
     public double getWattage() { return wattage; }
     public void setWattage(double wattage) { this.wattage = wattage; }
+
+    public int getQuantity() { return quantity; }
+    public void setQuantity(int quantity) { this.quantity = quantity; }
 
     public double getHoursPerDay() { return hoursPerDay; }
     public void setHoursPerDay(double hoursPerDay) { this.hoursPerDay = hoursPerDay; }

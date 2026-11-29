@@ -155,9 +155,10 @@ document.getElementById("registerForm").addEventListener("submit", async e => {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-            username: document.getElementById("regUsername").value,
+            name: document.getElementById("regName").value.trim(),
+            email: document.getElementById("regEmail").value.trim(),
             password: document.getElementById("regPassword").value,
-            householdName: document.getElementById("regHousehold").value,
+            householdType: document.getElementById("regHousehold").value.trim(),
             familyMembers: parseInt(document.getElementById("regMembers").value, 10),
             city: document.getElementById("regCity").value
         })
@@ -177,7 +178,7 @@ document.getElementById("loginForm").addEventListener("submit", async e => {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-            username: document.getElementById("loginUsername").value,
+            email: document.getElementById("loginEmail").value.trim(),
             password: document.getElementById("loginPassword").value
         })
     });
@@ -218,10 +219,10 @@ async function loadDashboard() {
     const res = await fetch(`/api/report/${currentUser.id}`);
     const data = await res.json();
 
-    document.getElementById("houseTitle").textContent = currentUser.householdName;
+    document.getElementById("houseTitle").textContent = currentUser.name || currentUser.householdType || currentUser.email;
     document.getElementById("memberCount").textContent = currentUser.familyMembers;
     document.getElementById("cityName").textContent = currentUser.city;
-    document.getElementById("perCapitaValue").textContent = `${data.perCapitaCo2} kg`;
+    document.getElementById("perCapitaValue").textContent = `${data.perCapitaCo2Kg ?? 0} kg`;
 
     document.getElementById("reportBody").innerHTML = data.logs.map(log => `
         <tr>
@@ -234,8 +235,8 @@ async function loadDashboard() {
         </tr>
     `).join("");
 
-    document.getElementById("ecoSuggestionsList").innerHTML = data.suggestions
-        .map(key => `<li>${I18N[currentLang][key] || key}</li>`)
+    document.getElementById("ecoSuggestionsList").innerHTML = (data.suggestionKeys || [])
+        .map(key => `<li>${I18N[currentLang][key.toLowerCase()] || key}</li>`)
         .join("");
 
     const ctx = document.getElementById("comparisonChart");
